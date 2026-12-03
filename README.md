@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Ruslan</h1>
-<h3 align="center">Mentor & Software Engineer at Holberton</h3>
+<h3 align="center">Mentor & Software Engineer</h3>
 
-- 🔭 I’m currently working on **Holberton Intranet**
-
-- 🌱 I’m currently learning **Big Data**
+- 🌱 I’m currently learning **Distributed systems**
 
 - 📝 I regularly write articles on [Linkedin](Linkedin)
 
-- 💬 Ask me about **Learning Methodologies, Ruby, C**
+- 💬 Ask me about **Learning Methodologies, Ruby, C, Javascript**
+
+- 📫 My project for learning programming **https://github.com/ruslanhamidov/Learn-Programming**
 
 - 📫 How to reach me **https://www.linkedin.com/in/ruslan-hamid/**
 
